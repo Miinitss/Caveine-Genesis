@@ -2,44 +2,69 @@
 
 ![Profil Caveine Genesis](./Assets/Profil%20Caveine%20Genesis.png)
 
-**Caveine Genesis** bukan sekadar bot biasa, melainkan salah satu **pilar utama** dalam ekosistem Discord Caveine. Bot ini dirancang untuk menangani operasional kompleks mulai dari verifikasi keamanan hingga manajemen kemitraan server.
+> **Pilar Keamanan Usia, Tata Kelola Peran, & Sinkronisasi Ekosistem** · `v4.2.0`
 
-## ✨ Fitur Unggulan
+**Caveine Genesis** adalah fondasi utama dalam ekosistem bot **Empire of Caveine**. Bot ini menjaga standar keamanan usia komunitas, mengatur siklus peran anggota secara otomatis, dan menyelaraskan data kepengurusan lintas bot secara aman.
 
-### ✅ Sistem Verifikasi & Analisis Usia (Complex System)
-- **Verifikasi Terintegrasi:** Memastikan member memenuhi syarat usia dengan proses yang aman
-- **Analisis Usia:** Fitur analitik mendalam untuk memantau demografi umur anggota server secara efisien.
-- **Anti-Automod Bypass:** Berkolaborasi dengan **Caveine Helper** menggunakan algoritma *abstract timing* dan limitasi DM harian cerdas untuk menghindari deteksi sistem otomatis Discord.
+---
 
-### 🎂 Birthday System (Privacy Focused)
-- Sistem peringatan ulang tahun otomatis yang menghargai privasi.
-- **Bday Settings:** Pengguna dapat mengatur apakah ulang tahunnya ingin diumumkan atau tetap disembunyikan (Default: *Hidden*).
+## ✨ Kapabilitas Utama
 
-### 🌈 Estetika & Manajemen Role
-- **Rainbow Gradation Role:** Memberikan efek warna pelangi dinamis pada role tertentu.
-- **Role Cleanup & Autorole:** Sinkronisasi database untuk memastikan member memiliki role yang sesuai dengan status verifikasi mereka.
+### 🛡️ Verifikasi & Kebijakan Usia Adaptif
+- **Verifikasi Terstruktur** — Alur verifikasi usia yang ramah dan terlindungi untuk menjaga kepatuhan aturan server.
+- **Audit & Transisi Dinamis** — Pemantauan batas usia warga beserta pelaporan berkala untuk penyesuaian kebijakan.
+- **Rekam Verifikasi Harian** — Mencatat aktivitas verifikasi manual guna mendukung transparansi kinerja tim.
 
-### 🤝 Ekosistem & Sinergi Kemitraan
-- **Support Synergy:** Terkoneksi dengan **Caveine Support** untuk membantu otomatisasi penambahan/penghapusan role *Duta Besar (Partner)* pada server-server mitra yang bekerja sama dengan server Caveine.
+### 🎭 Tata Kelola Peran Otomatis
+- **Peran Sementara Berbatas Waktu** — Pemberian dan pencabutan peran otomatis (cuti, pelaksana tugas, hingga sanksi disipliner) sesuai jadwal.
+- **Proteksi Status Purna Tugas** — Memastikan peran mantan pengurus tetap melekat secara otomatis meskipun anggota keluar dan bergabung kembali.
+- **Autorole & Gradien Eksklusif** — Pengaturan peran awal anggota baru dan pewarnaan peran gradasi khas Caveine.
 
-## 🏗️ Arsitektur & Teknologi
-- **Pilar Ekosistem:** Beroperasi sebagai komponen vital yang saling tersinkronisasi dengan bot lain di keluarga bot Caveine.
-- **Database:** Menggunakan **PostgreSQL (PSQL)** yang di-hosting di **Supabase** untuk performa tinggi dan skalabilitas data.
-- **Infrastructure:** Menggunakan sistem multi-instance (Helper Bots) untuk menangani tugas-tugas intensif seperti DM massal secara aman.
+### 🎂 Perayaan Komunitas & Statistik
+- **Ulang Tahun & Caveine-versary** — Ucapan perayaan otomatis dengan kendali privasi penuh di tangan masing-masing anggota (*default: privat*).
+- **Analisis Demografi** — Ringkasan sebaran usia komunitas yang informatif tanpa mengekspos data pribadi anggota.
 
-## 🖼️ Gallery & Preview
+---
 
-### 📋 Daftar Slash Commands
-![Daftar Slash command](./Assets/Daftar%20Slash%20command.png)
+## ⚡ Daftar Slash Command
 
-### 📊 Age Analysis & Stats
+| Grup Command | Perintah |
+| :--- | :--- |
+| **`/age`** | `analysis`, `view`, `clear`, `restore`, `update`, `panel`, `policy_view`, `policy_set`, `transition_audit`, `transition_enforce`, `manual_verify` |
+| **`/analytics`** | `overview`, `funnel`, `config` |
+| **`/bday`** | `settings`, `testing`, `update` |
+| **`/celebration`** | `config` |
+| **`/dm`** | `manverif` |
+| **`/role`** | `grant_temp`, `revoke_temp`, `active_timed`, `config` |
+| **`/rgb`** | `reset` |
+| **Umum** | `/changelog` |
+
+---
+
+## 🔗 Sinergi Ekosistem
+
+| Bot Terhubung | Peran Kolaborasi |
+| :--- | :--- |
+| **Caveine Support** | Menyelaraskan peran mitra *Duta Besar*, status cuti staf, penugasan Plt, dan status purna tugas |
+| **CaveineAI** | Menyediakan direktori pengurus aktif, purna tugas, dan ringkasan statistik komunitas |
+
+---
+
+## 🖼️ Galeri Antarmuka
+
+<details>
+<summary>Lihat galeri tangkapan layar fitur</summary>
+
+### 📊 Statistik & Verifikasi Usia
 ![Age analysis](./Assets/Age%20analysis.png)
 ![Age view](./Assets/Age%20view.png)
 
-### 🎊 Event & Aesthetics
+### 🎊 Perayaan & Estetika Peran
 ![Pengumuman ulang tahun](./Assets/Pengumuman%20ulang%20tahun.png)
 ![Rainbow gradient role](./Assets/Rainbow%20gradient%20role.png)
 
+</details>
+
 ---
-*Developed with ❤️ by **Minits***
-*Private Repository - Caveine Ecosystem*
+
+*Empire of Caveine · Developed by **Minits** · Private Showcase Repository*
