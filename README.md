@@ -1,70 +1,73 @@
-# Caveine Genesis
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./Assets/banner-dark.svg" />
+    <img src="./Assets/banner.svg" alt="Caveine Genesis Banner" width="100%" />
+  </picture>
+</p>
 
-![Profil Caveine Genesis](./Assets/Profil%20Caveine%20Genesis.png)
+<p align="center">
+  <strong>Caveine Genesis</strong> adalah fondasi keamanan usia, tata kelola peran otomatis, dan sinkronisasi kepengurusan di ekosistem <strong>Empire of Caveine</strong>.<br/>
+  <em>Calm foundations, steady protection across the community.</em> 🫧<br/>
+  <sub>🔒 <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · Empire of Caveine · Private Showcase</sub>
+</p>
 
-> **Pilar Keamanan Usia, Tata Kelola Peran, & Sinkronisasi Ekosistem** · `v4.2.0`
-
-**Caveine Genesis** adalah fondasi utama dalam ekosistem bot **Empire of Caveine**. Bot ini menjaga standar keamanan usia komunitas, mengatur siklus peran anggota secara otomatis, dan menyelaraskan data kepengurusan lintas bot secara aman.
-
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./Assets/divider-dark.svg" />
+    <img src="./Assets/divider.svg" alt="" width="100%" />
+  </picture>
+</p>
 
 ## ✨ Kapabilitas Utama
 
-### 🛡️ Verifikasi & Kebijakan Usia Adaptif
-- **Verifikasi Terstruktur** — Alur verifikasi usia yang ramah dan terlindungi untuk menjaga kepatuhan aturan server.
-- **Audit & Transisi Dinamis** — Pemantauan batas usia warga beserta pelaporan berkala untuk penyesuaian kebijakan.
-- **Rekam Verifikasi Harian** — Mencatat aktivitas verifikasi manual guna mendukung transparansi kinerja tim.
+- **Verifikasi & Kebijakan Usia Adaptif** — Alur verifikasi usia yang ramah dan terlindungi, dilengkapi pemantauan batas usia serta penomoran kasus terpisah (`IMU` untuk indikasi manipulasi usia, `UNA` untuk di bawah batas usia).
+- **Tata Kelola Peran Otomatis** — Pemberian dan pencabutan peran sementara berbatas waktu, proteksi status purna tugas saat anggota keluar-masuk, autorole, serta pewarnaan peran gradien khas Caveine.
+- **Perayaan Komunitas & Statistik** — Ucapan ulang tahun dan *Caveine-versary* otomatis dengan kendali privasi penuh di tangan anggota (*default: privat*), disertai analisis demografi yang aman.
 
-### 🎭 Tata Kelola Peran Otomatis
-- **Peran Sementara Berbatas Waktu** — Pemberian dan pencabutan peran otomatis (cuti, pelaksana tugas, hingga sanksi disipliner) sesuai jadwal.
-- **Proteksi Status Purna Tugas** — Memastikan peran mantan pengurus tetap melekat secara otomatis meskipun anggota keluar dan bergabung kembali.
-- **Autorole & Gradien Eksklusif** — Pengaturan peran awal anggota baru dan pewarnaan peran gradasi khas Caveine.
+## 🫧 Perintah Utama
 
-### 🎂 Perayaan Komunitas & Statistik
-- **Ulang Tahun & Caveine-versary** — Ucapan perayaan otomatis dengan kendali privasi penuh di tangan masing-masing anggota (*default: privat*).
-- **Analisis Demografi** — Ringkasan sebaran usia komunitas yang informatif tanpa mengekspos data pribadi anggota.
-
----
-
-## ⚡ Daftar Slash Command
-
-| Grup Command | Perintah |
+| Grup | Perintah |
 | :--- | :--- |
-| **`/age`** | `analysis`, `view`, `clear`, `restore`, `update`, `panel`, `policy_view`, `policy_set`, `transition_audit`, `transition_enforce`, `manual_verify` |
+| **`/age`** | `analysis`, `channel_readiness`, `view`, `clear`, `restore`, `update`, `panel`, `panel_update`, `panel_delete`, `policy_view`, `policy_set`, `policy_test`, `transition_audit`, `transition_enforce`, `underage_new_report`, `manual_verify` |
 | **`/analytics`** | `overview`, `funnel`, `config` |
 | **`/bday`** | `settings`, `testing`, `update` |
 | **`/celebration`** | `config` |
+| **`/channel_lock`** | `add`, `list`, `remind_now`, `remove` |
 | **`/dm`** | `manverif` |
 | **`/role`** | `grant_temp`, `revoke_temp`, `active_timed`, `config` |
 | **`/rgb`** | `reset` |
-| **Umum** | `/changelog` |
-
----
+| **Umum** | `/changelog`, `/ui_config` |
 
 ## 🔗 Sinergi Ekosistem
 
 | Bot Terhubung | Peran Kolaborasi |
 | :--- | :--- |
-| **Caveine Support** | Menyelaraskan peran mitra *Duta Besar*, status cuti staf, penugasan Plt, dan status purna tugas |
+| **Caveine Support** | Menyelaraskan peran mitra *Duta Besar*, status cuti, penugasan Plt, dan status purna tugas |
+| **Caveine Arbiter** | Meneruskan antrean peninjauan kasus batas usia dan manipulasi usia (`UNA` / `IMU`) |
 | **CaveineAI** | Menyediakan direktori pengurus aktif, purna tugas, dan ringkasan statistik komunitas |
 
----
-
-## 🖼️ Galeri Antarmuka
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./Assets/divider-dark.svg" />
+    <img src="./Assets/divider.svg" alt="" width="100%" />
+  </picture>
+</p>
 
 <details>
-<summary>Lihat galeri tangkapan layar fitur</summary>
+<summary>🖼️ <strong>Galeri Antarmuka</strong> — <em>klik untuk membuka</em></summary>
+<br/>
 
-### 📊 Statistik & Verifikasi Usia
-![Age analysis](./Assets/Age%20analysis.png)
-![Age view](./Assets/Age%20view.png)
-
-### 🎊 Perayaan & Estetika Peran
-![Pengumuman ulang tahun](./Assets/Pengumuman%20ulang%20tahun.png)
-![Rainbow gradient role](./Assets/Rainbow%20gradient%20role.png)
+<p align="center">
+  <img src="./Assets/Age%20analysis.png" alt="Age Analysis" width="48%" />
+  <img src="./Assets/Age%20view.png" alt="Age View" width="48%" />
+</p>
+<p align="center">
+  <img src="./Assets/Pengumuman%20ulang%20tahun.png" alt="Pengumuman Ulang Tahun" width="48%" />
+  <img src="./Assets/Rainbow%20gradient%20role.png" alt="Rainbow Gradient Role" width="48%" />
+</p>
 
 </details>
 
----
-
-*Empire of Caveine · Developed by **Minits** · Private Showcase Repository*
+<p align="center">
+  <sub>made with calm tides &amp; pastel dreams · <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · <strong>Empire of Caveine</strong> · Private Showcase by <strong>Minits</strong></sub>
+</p>

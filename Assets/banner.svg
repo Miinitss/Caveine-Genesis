@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="190" viewBox="0 0 840 190" fill="none">
+  <style>
+    .waveA { animation: waveDriftA 9s ease-in-out infinite; }
+    .waveB { animation: waveDriftB 12s ease-in-out infinite; }
+    .orbit { transform-origin: 0px 0px; animation: slowSpin 38s linear infinite; }
+    .emblem { animation: gentleFloat 5.4s ease-in-out infinite; }
+    .sparkA { animation: twinkle 3.6s ease-in-out infinite; }
+    .sparkB { animation: twinkle 4.4s ease-in-out infinite 1.4s; }
+    .sparkC { animation: twinkle 5.1s ease-in-out infinite 2.5s; }
+    .pillDot { transform-origin: 60px 47px; animation: dotPulse 3.2s ease-in-out infinite; }
+    @keyframes waveDriftA { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-22px); } }
+    @keyframes waveDriftB { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(22px); } }
+    @keyframes slowSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes gentleFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    @keyframes twinkle { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.95; } }
+    @keyframes dotPulse { 0%, 100% { transform: scale(1); opacity: 0.8; } 50% { transform: scale(1.38); opacity: 1; } }
+  </style>
+  <defs>
+    <linearGradient id="bgGradL" x1="0" y1="0" x2="840" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d9f0f9"/>
+      <stop offset="52%" stop-color="#e8e3f8"/>
+      <stop offset="100%" stop-color="#f7e0ec"/>
+    </linearGradient>
+    <linearGradient id="emblemGradL" x1="-48" y1="-48" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fcff" stop-opacity="0.92"/>
+      <stop offset="55%" stop-color="#f3eefc" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#fcf0f5" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="logoGradL" x1="-29" y1="-29" x2="29" y2="29" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ebbfa8"/>
+      <stop offset="55%" stop-color="#97cab8"/>
+      <stop offset="100%" stop-color="#7db8cc"/>
+    </linearGradient>
+    <clipPath id="cardClipL">
+      <rect x="0.75" y="0.75" width="838.5" height="188.5" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClipL)">
+    <rect width="840" height="190" fill="url(#bgGradL)"/>
+    <path class="waveA" d="M-40 140 Q180 118 360 142 T720 132 T920 144 L920 195 L-40 195 Z" fill="#ffffff" fill-opacity="0.34"/>
+    <path class="waveB" d="M-40 156 Q210 138 420 160 T920 150 L920 195 L-40 195 Z" fill="#ffffff" fill-opacity="0.30"/>
+
+    <circle class="sparkA" cx="595" cy="36" r="2.2" fill="#ffffff"/>
+    <circle class="sparkB" cx="775" cy="148" r="2.6" fill="#f2b8d2"/>
+    <circle class="sparkC" cx="628" cy="150" r="1.9" fill="#8cc8de"/>
+    <circle class="sparkB" cx="746" cy="32" r="1.8" fill="#d8c8f5"/>
+
+    <rect x="44" y="34" width="232" height="26" rx="13" fill="#ffffff" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="1" stroke-width="1"/>
+    <circle class="pillDot" cx="60" cy="47" r="3" fill="#4b8ea8"/>
+    <text x="72" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.1" fill="#4b8ea8">EMPIRE OF CAVEINE  ·  V4.6.0</text>
+
+    <text x="44" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#2c3e55">Caveine Genesis</text>
+    <text x="45" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#51657e">Age Safety · Role Lifecycle · Ecosystem Sync</text>
+    <text x="45" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-style="italic" fill="#6f8096">"Calm foundations, steady protection across the community."</text>
+
+    <g transform="translate(690, 95)">
+      <circle class="orbit" cx="0" cy="0" r="64" fill="#ffffff" fill-opacity="0.38" stroke="#c3e0ee" stroke-opacity="0.95" stroke-width="1.4" stroke-dasharray="4 6"/>
+      <g class="emblem">
+        <circle cx="0" cy="0" r="48" fill="url(#emblemGradL)" stroke="#ffffff" stroke-opacity="1" stroke-width="1.8"/>
+        <path d="M20.48 -28.09Q24.11 -29.00 24.47 -28.82Q24.83 -28.64 23.56 -27.91Q22.29 -27.19 20.84 -25.74Q19.39 -24.29 17.76 -21.39Q16.13 -18.49 15.77 -17.22Q15.41 -15.95 15.41 -13.05Q15.41 -10.15 16.86 -5.44Q18.31 -0.72 18.67 4.17Q19.03 9.06 18.31 12.51Q17.58 15.95 15.95 18.67Q14.32 21.39 12.69 23.02Q11.06 24.65 9.06 25.92Q7.07 27.19 4.89 27.91Q2.72 28.64 0.18 28.82Q-2.36 29.00 -4.17 28.64Q-5.98 28.27 -7.79 27.37Q-9.61 26.46 -10.88 25.38Q-12.14 24.29 -13.23 22.29Q-14.32 20.30 -15.04 18.31Q-15.77 16.31 -15.77 13.96Q-15.77 11.60 -15.22 10.15Q-14.68 8.70 -13.78 10.88Q-12.87 13.05 -11.78 14.14Q-10.69 15.22 -8.52 16.31Q-6.34 17.40 -3.81 17.22Q-1.27 17.04 -0.18 16.49Q0.91 15.95 2.17 14.68Q3.44 13.41 3.99 12.51Q4.53 11.60 5.08 9.42Q5.62 7.25 5.62 4.17Q5.62 1.09 4.53 -2.17Q3.44 -5.44 3.08 -7.61Q2.72 -9.79 2.90 -11.60Q3.08 -13.41 3.62 -14.86Q4.17 -16.31 4.53 -16.49Q4.89 -16.68 5.44 -17.94Q5.98 -19.21 9.24 -22.11Q12.51 -25.01 14.68 -26.10Q16.86 -27.19 20.48 -28.09Z M-16.68 -9.06Q-12.87 -10.51 -9.79 -10.51Q-6.71 -10.51 -4.53 -9.61Q-2.36 -8.70 -0.54 -6.71Q1.27 -4.71 2.54 -1.45Q3.81 1.81 3.99 4.17Q4.17 6.52 3.62 8.70Q3.08 10.88 2.72 11.06Q2.36 11.24 2.17 11.96Q1.99 12.69 0.00 14.14Q-1.99 15.59 -3.81 15.77Q-5.62 15.95 -6.52 15.59Q-7.43 15.22 -8.34 14.68Q-9.24 14.14 -10.51 12.51Q-11.78 10.88 -11.96 5.62Q-12.14 0.36 -12.51 -0.72Q-12.87 -1.81 -14.14 -2.90Q-15.41 -3.99 -17.04 -4.53Q-18.67 -5.08 -20.48 -5.08Q-22.29 -5.08 -23.38 -4.71Q-24.47 -4.35 -22.47 -5.98Q-20.48 -7.61 -16.68 -9.06Z" fill="url(#logoGradL)" fill-rule="evenodd" stroke="#ffffff" stroke-opacity="0.55" stroke-width="0.9"/>
+      </g>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="838.5" height="188.5" rx="22" stroke="#dce7f2" stroke-width="1.5"/>
+</svg>
