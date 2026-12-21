@@ -20,9 +20,9 @@
 
 ## ✨ Kapabilitas Utama
 
-- **Verifikasi & Kebijakan Usia Adaptif** — Alur verifikasi usia yang ramah dan terlindungi, dilengkapi pemantauan batas usia serta penomoran kasus terpisah (`IMU` untuk indikasi manipulasi usia, `UNA` untuk di bawah batas usia).
-- **Tata Kelola Peran Otomatis** — Pemberian dan pencabutan peran sementara berbatas waktu, proteksi status purna tugas saat anggota keluar-masuk, autorole, serta pewarnaan peran gradien khas Caveine.
-- **Perayaan Komunitas & Statistik** — Ucapan ulang tahun dan *Caveine-versary* otomatis dengan kendali privasi penuh di tangan anggota (*default: privat*), disertai analisis demografi yang aman.
+- **Verifikasi & Kebijakan Usia Adaptif** - Alur verifikasi usia yang ramah dan terlindungi, dilengkapi pemantauan batas usia serta penomoran kasus terpisah (`IMU` untuk indikasi manipulasi usia, `UNA` untuk di bawah batas usia).
+- **Tata Kelola Peran Otomatis** - Pemberian dan pencabutan peran sementara berbatas waktu, proteksi status purna tugas saat anggota keluar-masuk, autorole, serta pewarnaan peran gradien khas Caveine.
+- **Perayaan Komunitas & Statistik** - Ucapan ulang tahun dan *Caveine-versary* otomatis dengan kendali privasi penuh di tangan anggota (*default: privat*), disertai analisis demografi yang aman.
 
 ## 🫧 Perintah Utama
 
@@ -54,7 +54,7 @@
 </p>
 
 <details>
-<summary>🖼️ <strong>Galeri Antarmuka</strong> — <em>klik untuk membuka</em></summary>
+<summary>🖼️ <strong>Galeri Antarmuka</strong> - <em>klik untuk membuka</em></summary>
 <br/>
 
 <p align="center">
