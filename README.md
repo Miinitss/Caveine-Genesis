@@ -8,7 +8,7 @@
 <p align="center">
   <strong>Caveine Genesis</strong> adalah fondasi keamanan usia, tata kelola peran otomatis, dan sinkronisasi kepengurusan di ekosistem <strong>Empire of Caveine</strong>.<br/>
   <em>Calm foundations, steady protection across the community.</em> 🫧<br/>
-  <sub>🔒 <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · Empire of Caveine · Private Showcase</sub>
+  <sub>🔒 <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · Empire of Caveine · Closed-Source Showcase</sub>
 </p>
 
 <p align="center">
@@ -69,5 +69,5 @@
 </details>
 
 <p align="center">
-  <sub>made with calm tides &amp; pastel dreams · <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · <strong>Empire of Caveine</strong> · Private Showcase by <strong>Minits</strong></sub>
+  <sub>made with calm tides &amp; pastel dreams · <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · <strong>Empire of Caveine</strong> · Closed-Source Showcase by <strong>Minits</strong></sub>
 </p>
