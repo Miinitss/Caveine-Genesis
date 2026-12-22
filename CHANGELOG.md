@@ -7,6 +7,24 @@
 
 
 
+
+
+## Seri 4.9
+> Pembaruan seri 4.9.
+
+### 4.9.0 · 23 Des 2026
+Pembaruan v4.9.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Menambahkan pencatatan jumlah akun bot harian secara otomatis agar statistik warga di web hanya menghitung anggota manusia.
+## Seri 4.8
+> Pembaruan seri 4.8.
+
+### 4.8.0 · 23 Des 2026
+Pembaruan v4.8.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Menambahkan panel verifikasi terpadu dengan dua tampilan dalam satu pesan (gambar banner dan panduan langkah tanpa judul ganda), tombol pembuatan tautan verifikasi pribadi sementara, tombol bantuan lewat thread privat, serta tautan langsung ke peraturan server.
 ## Seri 4.7
 > Pembaruan seri 4.7.
 
