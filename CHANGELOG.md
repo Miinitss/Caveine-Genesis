@@ -9,6 +9,21 @@
 
 
 
+
+## Seri 5.0
+> Pembaruan seri 5.0.
+
+
+### 5.0.1 · 26 Des 2026
+Pembaruan v5.0.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memperbaiki pemanggilan `get_channel_or_fetch` dengan `interaction.client` dan pemanggilan callback tombol `Bantuan Verifikasi`.
+### 5.0.0 · 26 Des 2026
+Kesiapan sinkronisasi pengaturan dan tampilan panel dari portal web.
+
+**✨ Fitur Baru (1)**
+- Menyiapkan sinkronisasi perubahan panel dan status modul dari portal web secara otomatis.
 ## Seri 4.9
 > Pembaruan seri 4.9.
 
