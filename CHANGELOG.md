@@ -12,6 +12,27 @@
 ## Seri 4.9
 > Pembaruan seri 4.9.
 
+
+
+
+### 4.9.3 · 25 Des 2026
+Pembaruan v4.9.3 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (2)**
+- Penyelarasan daftar role dan ruang obrolan server kini lebih rapi serta tidak saling tertukar antar lingkungan pengujian dan utama
+- Penanganan tombol bantuan verifikasi dan klaim kasus kini lebih hemat memori serta menjaga koneksi penyimpanan tetap stabil sepanjang hari
+### 4.9.2 · 23 Des 2026
+Pembaruan v4.9.2 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (3)**
+- Pengecekan syarat usia akun 7 hari dan waktu tunggu 10 menit sebelum tautan verifikasi diterbitkan
+- Penyatuan tombol bantuan verifikasi agar alur pembuatan ruang bantuan lebih rapi dan konsisten
+- Penyesuaian aturan akses baca data lintas layanan agar selaras dengan pengaturan keamanan terbaru
+### 4.9.1 · 23 Des 2026
+Pembaruan v4.9.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memperketat keamanan tautan verifikasi pribadi dengan penanda sekali pakai, mencegah klaim ganda dan spam thread bantuan, serta memisahkan data metadata sandbox dari server utama.
 ### 4.9.0 · 23 Des 2026
 Pembaruan v4.9.0 untuk peningkatan fitur dan stabilitas.
 
