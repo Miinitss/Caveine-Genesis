@@ -16,6 +16,12 @@
 ## Seri 5.3
 > Pembaruan seri 5.3.
 
+
+### 5.3.1 · 29 Des 2026
+Menjaga alur verifikasi tetap rapi bagi warga yang sudah terdaftar.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Menampilkan pesan pemberitahuan apabila warga yang sudah terverifikasi menekan ulang tombol atau perintah tautan verifikasi, serta mencegah pembuatan tautan ganda dalam waktu berdekatan.
 ### 5.3.0 · 28 Des 2026
 Pembaruan alur bantuan verifikasi manual dan perapian perlindungan data.
 
