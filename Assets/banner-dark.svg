@@ -1,166 +1,153 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="190" viewBox="0 0 840 190" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="120" viewBox="0 0 840 120" fill="none">
   <style>
-    @keyframes waveSlide1 {
+    @keyframes bpGridDrift {
       0% { transform: translateX(0px); }
-      100% { transform: translateX(420px); }
-    }
-    @keyframes waveSlide2 {
-      0% { transform: translateX(420px); }
-      100% { transform: translateX(0px); }
+      100% { transform: translateX(28px); }
     }
     @keyframes shimmerSweep {
-      0% { transform: translateX(-320px) skewX(-22deg); opacity: 0; }
+      0% { transform: translateX(-240px) skewX(-24deg); opacity: 0; }
       20% { opacity: 1; }
       80% { opacity: 1; }
-      100% { transform: translateX(1080px) skewX(-22deg); opacity: 0; }
+      100% { transform: translateX(1020px) skewX(-24deg); opacity: 0; }
     }
-    @keyframes glowDrift {
-      0%, 100% { opacity: 0.6; transform: scale(0.95); }
-      50% { opacity: 1; transform: scale(1.14); }
+    @keyframes dataTraceR {
+      0% { transform: translateX(-220px); opacity: 0; }
+      18% { opacity: 1; }
+      82% { opacity: 1; }
+      100% { transform: translateX(880px); opacity: 0; }
     }
-    @keyframes ringSpinCW {
+    @keyframes dataTraceL {
+      0% { transform: translateX(880px); opacity: 0; }
+      18% { opacity: 1; }
+      82% { opacity: 1; }
+      100% { transform: translateX(-220px); opacity: 0; }
+    }
+    @keyframes liveBlink {
+      0%, 100% { opacity: 0.28; transform: scale(0.76); }
+      50% { opacity: 1; transform: scale(1.22); }
+    }
+    @keyframes liveSonar {
+      0% { transform: scale(0.9); opacity: 0.92; }
+      80%, 100% { transform: scale(3.3); opacity: 0; }
+    }
+    @keyframes reticleCW {
       from { transform: rotate(0deg); }
       to { transform: rotate(360deg); }
     }
-    @keyframes ringSpinCCW {
+    @keyframes reticleCCW {
       from { transform: rotate(360deg); }
       to { transform: rotate(0deg); }
     }
     @keyframes sonarHalo {
-      0% { transform: scale(0.94); opacity: 0.72; }
-      85%, 100% { transform: scale(1.48); opacity: 0; }
+      0% { transform: scale(0.92); opacity: 0.78; }
+      85%, 100% { transform: scale(1.62); opacity: 0; }
     }
-    @keyframes emblemFloat {
-      0%, 100% { transform: translateY(-8px); }
-      50% { transform: translateY(8px); }
+    @keyframes emblemHover {
+      0%, 100% { transform: translateY(-4.5px); }
+      50% { transform: translateY(4.5px); }
     }
-    @keyframes starTwinkle {
-      0%, 100% { opacity: 0.16; transform: scale(0.65) rotate(0deg); }
-      50% { opacity: 1; transform: scale(1.32) rotate(18deg); }
+    @keyframes starGlow {
+      0%, 100% { opacity: 0.18; transform: scale(0.65) rotate(0deg); }
+      50% { opacity: 1; transform: scale(1.32) rotate(16deg); }
     }
-    @keyframes bubbleRise1 {
-      0% { transform: translateY(28px) translateX(0px); opacity: 0; }
-      20% { opacity: 0.95; }
-      80% { opacity: 0.78; }
-      100% { transform: translateY(-112px) translateX(10px); opacity: 0; }
+    @keyframes ambBreath {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
     }
-    @keyframes bubbleRise2 {
-      0% { transform: translateY(24px) translateX(0px); opacity: 0; }
-      24% { opacity: 0.92; }
-      82% { opacity: 0.72; }
-      100% { transform: translateY(-122px) translateX(-10px); opacity: 0; }
-    }
-    @keyframes liveBlink {
-      0%, 100% { opacity: 0.30; transform: scale(0.78); }
-      45%, 55% { opacity: 1; transform: scale(1.22); }
-    }
-    @keyframes liveSonar {
-      0% { transform: scale(0.9); opacity: 0.92; }
-      80%, 100% { transform: scale(3.4); opacity: 0; }
-    }
-    .wave1 { animation: waveSlide1 5.6s linear infinite; }
-    .wave2 { animation: waveSlide2 7.8s linear infinite; }
-    .shimmer { animation: shimmerSweep 6.4s ease-in-out infinite; }
-    .ambGlow { transform-origin: 690px 95px; animation: glowDrift 4.4s ease-in-out infinite; }
-    .orbitOuter { animation: ringSpinCW 13s linear infinite; }
-    .orbitInner { animation: ringSpinCCW 9.5s linear infinite; }
-    .haloRipple1 { animation: sonarHalo 2.8s ease-out infinite; }
-    .haloRipple2 { animation: sonarHalo 2.8s ease-out 1.4s infinite; }
-    .emblem { animation: emblemFloat 3.1s ease-in-out infinite; }
-    .spark1 { animation: starTwinkle 2.1s ease-in-out infinite; }
-    .spark2 { animation: starTwinkle 1.9s ease-in-out 0.6s infinite; }
-    .spark3 { animation: starTwinkle 2.5s ease-in-out 1.1s infinite; }
-    .spark4 { animation: starTwinkle 2.3s ease-in-out 1.5s infinite; }
-    .titleStar { animation: starTwinkle 2.4s ease-in-out infinite; }
-    .b1 { animation: bubbleRise1 3.8s ease-in-out infinite; }
-    .b2 { animation: bubbleRise2 4.5s ease-in-out 0.9s infinite; }
-    .b3 { animation: bubbleRise1 3.6s ease-in-out 1.7s infinite; }
-    .b4 { animation: bubbleRise2 4.2s ease-in-out 0.4s infinite; }
-    .b5 { animation: bubbleRise1 4.9s ease-in-out 2.3s infinite; }
-    .b6 { animation: bubbleRise2 4.0s ease-in-out 2.8s infinite; }
+    .bpGrid { animation: bpGridDrift 5.2s linear infinite; }
+    .shimmer { animation: shimmerSweep 6.0s ease-in-out infinite; }
+    .traceR { animation: dataTraceR 3.2s ease-in-out infinite; }
+    .traceL { animation: dataTraceL 3.9s ease-in-out 1.4s infinite; }
     .liveDot { animation: liveBlink 1.5s ease-in-out infinite; }
     .liveRing { animation: liveSonar 1.5s ease-out infinite; }
+    .reticleOuter { animation: reticleCW 12s linear infinite; }
+    .reticleInner { animation: reticleCCW 8.5s linear infinite; }
+    .halo1 { animation: sonarHalo 2.6s ease-out infinite; }
+    .halo2 { animation: sonarHalo 2.6s ease-out 1.3s infinite; }
+    .emblemBob { animation: emblemHover 2.9s ease-in-out infinite; }
+    .titleStar { animation: starGlow 2.3s ease-in-out infinite; }
+    .s1 { animation: starGlow 2.0s ease-in-out infinite; }
+    .s2 { animation: starGlow 2.5s ease-in-out 0.8s infinite; }
+    .s3 { animation: starGlow 2.2s ease-in-out 1.4s infinite; }
+    .ambGlow { animation: ambBreath 4.2s ease-in-out infinite; }
   </style>
   <defs>
-    <linearGradient id="bgGradD" x1="0" y1="0" x2="840" y2="190" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#182d3e"/>
-      <stop offset="52%" stop-color="#222440"/>
-      <stop offset="100%" stop-color="#322238"/>
+    <linearGradient id="bgBpD" x1="0" y1="0" x2="840" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#101829"/>
+      <stop offset="56%" stop-color="#152138"/>
+      <stop offset="100%" stop-color="#1d223e"/>
     </linearGradient>
-    <radialGradient id="glowAD" cx="18%" cy="22%" r="46%">
-      <stop offset="0%" stop-color="#9ad8c6" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#9ad8c6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowBD" cx="82%" cy="52%" r="42%">
+    <radialGradient id="glowBpD" cx="90%" cy="50%" r="36%">
       <stop offset="0%" stop-color="#f2ccb6" stop-opacity="0.34"/>
       <stop offset="100%" stop-color="#f2ccb6" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="shimmerGradD" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="shimmerBpD" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.09"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="emblemGradD" x1="-48" y1="-48" x2="48" y2="48" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1f3347" stop-opacity="0.94"/>
-      <stop offset="55%" stop-color="#292446" stop-opacity="0.94"/>
-      <stop offset="100%" stop-color="#39243c" stop-opacity="0.94"/>
+    <linearGradient id="accentLineD" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2ccb6" stop-opacity="0.35"/>
+      <stop offset="45%" stop-color="#9ad8c6" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#8cd0e6" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#f2ccb6" stop-opacity="0.35"/>
     </linearGradient>
-    <linearGradient id="logoGradD" x1="-29" y1="-29" x2="29" y2="29" gradientUnits="userSpaceOnUse">
+    <linearGradient id="beamGradD" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f2ccb6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#8cd0e6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="logoBpD" x1="-29" y1="-29" x2="29" y2="29" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#f2ccb6"/>
       <stop offset="55%" stop-color="#9ad8c6"/>
       <stop offset="100%" stop-color="#8cd0e6"/>
     </linearGradient>
-    <clipPath id="cardClipD">
-      <rect x="0.75" y="0.75" width="838.5" height="188.5" rx="22"/>
+    <clipPath id="clipBpD">
+      <rect x="0.75" y="0.75" width="838.5" height="118.5" rx="16"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#cardClipD)">
-    <rect width="840" height="190" fill="url(#bgGradD)"/>
-    <rect width="840" height="190" fill="url(#glowAD)"/>
-    <rect class="ambGlow" width="840" height="190" fill="url(#glowBD)"/>
-    <rect class="shimmer" x="0" y="-20" width="150" height="230" fill="url(#shimmerGradD)"/>
-
-    <g>
-      <path class="wave1" d="M-840 142 Q-735 114 -630 142 T-420 142 T-210 142 T0 142 T210 142 T420 142 T630 142 T840 142 T1050 142 T1260 142 L1260 198 L-840 198 Z" fill="#f2ccb6" fill-opacity="0.21"/>
-      <path class="wave2" d="M-840 160 Q-735 186 -630 160 T-420 160 T-210 160 T0 160 T210 160 T420 160 T630 160 T840 160 T1050 160 T1260 160 L1260 198 L-840 198 Z" fill="#8cd0e6" fill-opacity="0.15"/>
+  <g clip-path="url(#clipBpD)">
+    <rect width="840" height="120" fill="url(#bgBpD)"/>
+    <g class="bpGrid" stroke="#f2ccb6" stroke-opacity="0.14" stroke-width="0.95">
+      <line x1="-28" y1="0" x2="-28" y2="120"/><line x1="0" y1="0" x2="0" y2="120"/><line x1="28" y1="0" x2="28" y2="120"/><line x1="56" y1="0" x2="56" y2="120"/><line x1="84" y1="0" x2="84" y2="120"/><line x1="112" y1="0" x2="112" y2="120"/><line x1="140" y1="0" x2="140" y2="120"/><line x1="168" y1="0" x2="168" y2="120"/><line x1="196" y1="0" x2="196" y2="120"/><line x1="224" y1="0" x2="224" y2="120"/><line x1="252" y1="0" x2="252" y2="120"/><line x1="280" y1="0" x2="280" y2="120"/><line x1="308" y1="0" x2="308" y2="120"/><line x1="336" y1="0" x2="336" y2="120"/><line x1="364" y1="0" x2="364" y2="120"/><line x1="392" y1="0" x2="392" y2="120"/><line x1="420" y1="0" x2="420" y2="120"/><line x1="448" y1="0" x2="448" y2="120"/><line x1="476" y1="0" x2="476" y2="120"/><line x1="504" y1="0" x2="504" y2="120"/><line x1="532" y1="0" x2="532" y2="120"/><line x1="560" y1="0" x2="560" y2="120"/><line x1="588" y1="0" x2="588" y2="120"/><line x1="616" y1="0" x2="616" y2="120"/><line x1="644" y1="0" x2="644" y2="120"/><line x1="672" y1="0" x2="672" y2="120"/><line x1="700" y1="0" x2="700" y2="120"/><line x1="728" y1="0" x2="728" y2="120"/><line x1="756" y1="0" x2="756" y2="120"/><line x1="784" y1="0" x2="784" y2="120"/><line x1="812" y1="0" x2="812" y2="120"/><line x1="840" y1="0" x2="840" y2="120"/><line x1="-28" y1="24" x2="868" y2="24"/><line x1="-28" y1="48" x2="868" y2="48"/><line x1="-28" y1="72" x2="868" y2="72"/><line x1="-28" y1="96" x2="868" y2="96"/>
     </g>
+    <rect class="ambGlow" width="840" height="120" fill="url(#glowBpD)"/>
+    <rect class="shimmer" x="0" y="-12" width="130" height="144" fill="url(#shimmerBpD)"/>
 
-    <g fill-opacity="0.28" stroke-width="1.4">
-      <circle class="b1" cx="556" cy="176" r="5.0" fill="#f2ccb6" stroke="#f2ccb6"/>
-      <circle class="b2" cx="606" cy="182" r="4.0" fill="#8cd0e6" stroke="#8cd0e6"/>
-      <circle class="b3" cx="766" cy="178" r="5.6" fill="#f2ccb6" stroke="#f2ccb6"/>
-      <circle class="b4" cx="802" cy="164" r="3.8" fill="#8cd0e6" stroke="#8cd0e6"/>
-      <circle class="b5" cx="508" cy="178" r="3.5" fill="#8cd0e6" stroke="#8cd0e6"/>
-      <circle class="b6" cx="642" cy="186" r="3.2" fill="#f2ccb6" stroke="#f2ccb6"/>
+    <rect x="0" y="0" width="840" height="2" fill="url(#accentLineD)" opacity="0.75"/>
+    <line x1="0" y1="118" x2="840" y2="118" stroke="#30496d" stroke-width="1"/>
+    <rect class="traceR" x="0" y="116" width="190" height="3.0" rx="1.5" fill="url(#beamGradD)"/>
+    <rect class="traceL" x="0" y="0.2" width="150" height="2.4" rx="1.2" fill="url(#beamGradD)" opacity="0.9"/>
+
+    <g transform="translate(618, 26)"><path class="s1" d="M0 -6.5 L1.8 -1.8 L6.5 0 L1.8 1.8 L0 6.5 L-1.8 1.8 L-6.5 0 L-1.8 -1.8 Z" fill="#9ad8c6"/></g>
+    <g transform="translate(668, 92)"><path class="s2" d="M0 -5.6 L1.5 -1.5 L5.6 0 L1.5 1.5 L0 5.6 L-1.5 1.5 L-5.6 0 L-1.5 -1.5 Z" fill="#f2ccb6"/></g>
+    <g transform="translate(558, 92)"><path class="s3" d="M0 -5.2 L1.4 -1.4 L5.2 0 L1.4 1.4 L0 5.2 L-1.4 1.4 L-5.2 0 L-1.4 -1.4 Z" fill="#8cd0e6"/></g>
+
+    <rect x="34" y="18" width="214" height="21" rx="10.5" fill="#f2ccb6" fill-opacity="0.14" stroke="#f2ccb6" stroke-opacity="0.42" stroke-width="1"/>
+    <g transform="translate(48, 28.5)">
+      <circle class="liveRing" cx="0" cy="0" r="2.9" fill="none" stroke="#8ce0c8" stroke-width="1.35"/>
+      <circle class="liveDot" cx="0" cy="0" r="2.9" fill="#8ce0c8"/>
     </g>
+    <text x="58" y="32" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.0" fill="#eaf4fc">INTERNAL SOURCE · V5.4.0</text>
 
-    <rect x="44" y="34" width="236" height="26" rx="13" fill="#ffffff" fill-opacity="0.14" stroke="#ffffff" stroke-opacity="0.32" stroke-width="1"/>
-    <g transform="translate(60, 47)">
-      <circle class="liveRing" cx="0" cy="0" r="3.3" fill="none" stroke="#9ad5ea" stroke-width="1.5"/>
-      <circle class="liveDot" cx="0" cy="0" r="3.3" fill="#9ad5ea"/>
-    </g>
-    <text class="pillText" x="72" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.1" fill="#9ad5ea">EMPIRE OF CAVEINE  ·  V5.3.1</text>
+    <text x="34" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.3" fill="#eef5fb">Caveine Genesis</text>
+    <g transform="translate(336, 58)"><path class="titleStar" d="M0 -7.8 L2.0 -2.0 L7.8 0 L2.0 2.0 L0 7.8 L-2.0 2.0 L-7.8 0 L-2.0 -2.0 Z" fill="#9ad8c6"/></g>
+    <text x="35" y="96" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.2" font-weight="400" fill="#a5bcd6">Unified Role Bus · Age Safety · Server Lifecycle</text>
 
-    <text x="44" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#eef4fb">Caveine Genesis</text>
-    <g transform="translate(364, 85)"><path class="titleStar" d="M0 -9.5 L2.5 -2.5 L9.5 0 L2.5 2.5 L0 9.5 L-2.5 2.5 L-9.5 0 L-2.5 -2.5 Z" fill="#8cd0e6"/></g>
-    <text x="45" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#b7cade">Age Safety · Role Lifecycle · Ecosystem Sync</text>
-    <text x="45" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-style="italic" fill="#92a7be">"Calm foundations, steady protection across the community."</text>
-
-    <g transform="translate(690, 95)">
-      <g class="emblem">
-      <circle class="haloRipple1" cx="0" cy="0" r="48" fill="none" stroke="#f2ccb6" stroke-width="1.5"/>
-      <circle class="haloRipple2" cx="0" cy="0" r="48" fill="none" stroke="#8cd0e6" stroke-width="1.3"/>
-      <circle class="orbitOuter" cx="0" cy="0" r="66" fill="#f2ccb6" fill-opacity="0.12" stroke="#7fb9cf" stroke-opacity="0.95" stroke-width="1.6" stroke-dasharray="6 7"/>
-      <circle class="orbitInner" cx="0" cy="0" r="56" fill="none" stroke="#8cd0e6" stroke-opacity="0.72" stroke-width="1.5" stroke-dasharray="22 24 8 26" stroke-linecap="round"/>
-      <circle cx="0" cy="0" r="47" fill="url(#emblemGradD)" stroke="#9ad5ea" stroke-opacity="0.66" stroke-width="2.0"/>
-        <path d="M20.48 -28.09Q24.11 -29.00 24.47 -28.82Q24.83 -28.64 23.56 -27.91Q22.29 -27.19 20.84 -25.74Q19.39 -24.29 17.76 -21.39Q16.13 -18.49 15.77 -17.22Q15.41 -15.95 15.41 -13.05Q15.41 -10.15 16.86 -5.44Q18.31 -0.72 18.67 4.17Q19.03 9.06 18.31 12.51Q17.58 15.95 15.95 18.67Q14.32 21.39 12.69 23.02Q11.06 24.65 9.06 25.92Q7.07 27.19 4.89 27.91Q2.72 28.64 0.18 28.82Q-2.36 29.00 -4.17 28.64Q-5.98 28.27 -7.79 27.37Q-9.61 26.46 -10.88 25.38Q-12.14 24.29 -13.23 22.29Q-14.32 20.30 -15.04 18.31Q-15.77 16.31 -15.77 13.96Q-15.77 11.60 -15.22 10.15Q-14.68 8.70 -13.78 10.88Q-12.87 13.05 -11.78 14.14Q-10.69 15.22 -8.52 16.31Q-6.34 17.40 -3.81 17.22Q-1.27 17.04 -0.18 16.49Q0.91 15.95 2.17 14.68Q3.44 13.41 3.99 12.51Q4.53 11.60 5.08 9.42Q5.62 7.25 5.62 4.17Q5.62 1.09 4.53 -2.17Q3.44 -5.44 3.08 -7.61Q2.72 -9.79 2.90 -11.60Q3.08 -13.41 3.62 -14.86Q4.17 -16.31 4.53 -16.49Q4.89 -16.68 5.44 -17.94Q5.98 -19.21 9.24 -22.11Q12.51 -25.01 14.68 -26.10Q16.86 -27.19 20.48 -28.09Z M-16.68 -9.06Q-12.87 -10.51 -9.79 -10.51Q-6.71 -10.51 -4.53 -9.61Q-2.36 -8.70 -0.54 -6.71Q1.27 -4.71 2.54 -1.45Q3.81 1.81 3.99 4.17Q4.17 6.52 3.62 8.70Q3.08 10.88 2.72 11.06Q2.36 11.24 2.17 11.96Q1.99 12.69 0.00 14.14Q-1.99 15.59 -3.81 15.77Q-5.62 15.95 -6.52 15.59Q-7.43 15.22 -8.34 14.68Q-9.24 14.14 -10.51 12.51Q-11.78 10.88 -11.96 5.62Q-12.14 0.36 -12.51 -0.72Q-12.87 -1.81 -14.14 -2.90Q-15.41 -3.99 -17.04 -4.53Q-18.67 -5.08 -20.48 -5.08Q-22.29 -5.08 -23.38 -4.71Q-24.47 -4.35 -22.47 -5.98Q-20.48 -7.61 -16.68 -9.06Z" fill="url(#logoGradD)" fill-rule="evenodd" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.95"/>
+    <g transform="translate(758, 60)">
+      <g class="emblemBob">
+      <circle class="halo1" cx="0" cy="0" r="29" fill="none" stroke="#f2ccb6" stroke-width="1.3"/>
+      <circle class="halo2" cx="0" cy="0" r="29" fill="none" stroke="#8cd0e6" stroke-width="1.1"/>
+      <circle class="reticleOuter" cx="0" cy="0" r="42" fill="none" stroke="#f2ccb6" stroke-opacity="0.72" stroke-width="1.4" stroke-dasharray="5 6"/>
+      <circle class="reticleInner" cx="0" cy="0" r="35" fill="none" stroke="#8cd0e6" stroke-opacity="0.65" stroke-width="1.3" stroke-dasharray="16 18 6 16" stroke-linecap="round"/>
+      <path d="M-48 0 L-40 0 M40 0 L48 0 M0 -48 L0 -40 M0 40 L0 48" stroke="#f2ccb6" stroke-opacity="0.62" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="28" fill="#162540" fill-opacity="0.94" stroke="#f2ccb6" stroke-opacity="0.72" stroke-width="1.5"/>
+        <g transform="scale(0.58)">
+          <path d="M20.48 -28.09Q24.11 -29.00 24.47 -28.82Q24.83 -28.64 23.56 -27.91Q22.29 -27.19 20.84 -25.74Q19.39 -24.29 17.76 -21.39Q16.13 -18.49 15.77 -17.22Q15.41 -15.95 15.41 -13.05Q15.41 -10.15 16.86 -5.44Q18.31 -0.72 18.67 4.17Q19.03 9.06 18.31 12.51Q17.58 15.95 15.95 18.67Q14.32 21.39 12.69 23.02Q11.06 24.65 9.06 25.92Q7.07 27.19 4.89 27.91Q2.72 28.64 0.18 28.82Q-2.36 29.00 -4.17 28.64Q-5.98 28.27 -7.79 27.37Q-9.61 26.46 -10.88 25.38Q-12.14 24.29 -13.23 22.29Q-14.32 20.30 -15.04 18.31Q-15.77 16.31 -15.77 13.96Q-15.77 11.60 -15.22 10.15Q-14.68 8.70 -13.78 10.88Q-12.87 13.05 -11.78 14.14Q-10.69 15.22 -8.52 16.31Q-6.34 17.40 -3.81 17.22Q-1.27 17.04 -0.18 16.49Q0.91 15.95 2.17 14.68Q3.44 13.41 3.99 12.51Q4.53 11.60 5.08 9.42Q5.62 7.25 5.62 4.17Q5.62 1.09 4.53 -2.17Q3.44 -5.44 3.08 -7.61Q2.72 -9.79 2.90 -11.60Q3.08 -13.41 3.62 -14.86Q4.17 -16.31 4.53 -16.49Q4.89 -16.68 5.44 -17.94Q5.98 -19.21 9.24 -22.11Q12.51 -25.01 14.68 -26.10Q16.86 -27.19 20.48 -28.09Z M-16.68 -9.06Q-12.87 -10.51 -9.79 -10.51Q-6.71 -10.51 -4.53 -9.61Q-2.36 -8.70 -0.54 -6.71Q1.27 -4.71 2.54 -1.45Q3.81 1.81 3.99 4.17Q4.17 6.52 3.62 8.70Q3.08 10.88 2.72 11.06Q2.36 11.24 2.17 11.96Q1.99 12.69 0.00 14.14Q-1.99 15.59 -3.81 15.77Q-5.62 15.95 -6.52 15.59Q-7.43 15.22 -8.34 14.68Q-9.24 14.14 -10.51 12.51Q-11.78 10.88 -11.96 5.62Q-12.14 0.36 -12.51 -0.72Q-12.87 -1.81 -14.14 -2.90Q-15.41 -3.99 -17.04 -4.53Q-18.67 -5.08 -20.48 -5.08Q-22.29 -5.08 -23.38 -4.71Q-24.47 -4.35 -22.47 -5.98Q-20.48 -7.61 -16.68 -9.06Z" fill="url(#logoBpD)" fill-rule="evenodd" stroke="#ffffff" stroke-opacity="0.28" stroke-width="0.9"/>
       </g>
-      <g transform="translate(-60, -34)"><path class="spark1" d="M0 -8.5 L2.2 -2.2 L8.5 0 L2.2 2.2 L0 8.5 L-2.2 2.2 L-8.5 0 L-2.2 -2.2 Z" fill="#8cd0e6"/></g>
-      <g transform="translate(58, -36)"><path class="spark2" d="M0 -7.0 L1.9 -1.9 L7.0 0 L1.9 1.9 L0 7.0 L-1.9 1.9 L-7.0 0 L-1.9 -1.9 Z" fill="#f2ccb6"/></g>
-      <g transform="translate(56, 42)"><path class="spark3" d="M0 -6.4 L1.7 -1.7 L6.4 0 L1.7 1.7 L0 6.4 L-1.7 1.7 L-6.4 0 L-1.7 -1.7 Z" fill="#ffffff"/></g>
-      <g transform="translate(-62, 36)"><path class="spark4" d="M0 -5.5 L1.5 -1.5 L5.5 0 L1.5 1.5 L0 5.5 L-1.5 1.5 L-5.5 0 L-1.5 -1.5 Z" fill="#f2ccb6"/></g>
+      </g>
     </g>
   </g>
-  <rect x="0.75" y="0.75" width="838.5" height="188.5" rx="22" stroke="#30435b" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="838.5" height="118.5" rx="16" stroke="#30496d" stroke-width="1.3"/>
 </svg>

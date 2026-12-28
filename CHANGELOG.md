@@ -13,6 +13,15 @@
 
 
 
+
+## Seri 5.4
+> Pembaruan seri 5.4.
+
+### 5.4.0 · 29 Des 2026
+Pembaruan v5.4.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Panel verifikasi utama kini tampil lewat `Caveine Verification` dan teks, gambar, tombol, serta emoji tombolnya dapat diatur langsung dari pengaturan tampilan
 ## Seri 5.3
 > Pembaruan seri 5.3.
 
