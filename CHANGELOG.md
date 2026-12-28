@@ -10,6 +10,42 @@
 
 
 
+
+
+
+## Seri 5.3
+> Pembaruan seri 5.3.
+
+### 5.3.0 · 28 Des 2026
+Pembaruan alur bantuan verifikasi manual dan perapian perlindungan data.
+
+**✨ Fitur Baru (1)**
+- Menambahkan tombol klaim, setujui, dan tolak langsung di dalam ruang bantuan verifikasi pribadi sehingga penanganan warga baru menjadi lebih cepat.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Menyelaraskan keputusan verifikasi manual antara ruang bantuan dan halaman pengurus agar status dan peran warga selalu sama.
+## Seri 5.2
+> Pembaruan seri 5.2.
+
+
+### 5.2.1 · 27 Des 2026
+Pembaruan v5.2.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memperbaiki akses sinkronisasi pengaturan agar pembaruan dari web dapat diterima bot ekosistem dengan lancar.
+### 5.2.0 · 26 Des 2026
+Pembaruan v5.2.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Perubahan tampilan pesan, perayaan, kebijakan usia, dan jadwal penutupan dari panel web sekarang langsung diterapkan ke bot serta daftar channel dan role server selalu tersinkron otomatis.
+## Seri 5.1
+> Pembaruan seri 5.1.
+
+### 5.1.0 · 26 Des 2026
+Pembaruan v5.1.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Menyambungkan pengaturan dari situs langsung ke `Caveine Genesis` agar perubahan kebijakan, perayaan, kunci channel, dan tampilan panel langsung terbaca otomatis.
 ## Seri 5.0
 > Pembaruan seri 5.0.
 
@@ -18,7 +54,7 @@
 Pembaruan v5.0.1 untuk peningkatan fitur dan stabilitas.
 
 **🐞 Perbaikan & Peningkatan (1)**
-- Memperbaiki pemanggilan `get_channel_or_fetch` dengan `interaction.client` dan pemanggilan callback tombol `Bantuan Verifikasi`.
+- Memperbaiki fungsi tombol `Bantuan Verifikasi` agar dapat membuka ruang bantuan dengan lancar.
 ### 5.0.0 · 26 Des 2026
 Kesiapan sinkronisasi pengaturan dan tampilan panel dari portal web.
 
@@ -35,7 +71,7 @@ Pembaruan v4.9.3 untuk peningkatan fitur dan stabilitas.
 
 **🐞 Perbaikan & Peningkatan (2)**
 - Penyelarasan daftar role dan ruang obrolan server kini lebih rapi serta tidak saling tertukar antar lingkungan pengujian dan utama
-- Penanganan tombol bantuan verifikasi dan klaim kasus kini lebih hemat memori serta menjaga koneksi penyimpanan tetap stabil sepanjang hari
+- Penanganan tombol bantuan verifikasi dan klaim kasus kini lebih ringan dan tetap stabil sepanjang hari.
 ### 4.9.2 · 23 Des 2026
 Pembaruan v4.9.2 untuk peningkatan fitur dan stabilitas.
 
@@ -47,7 +83,7 @@ Pembaruan v4.9.2 untuk peningkatan fitur dan stabilitas.
 Pembaruan v4.9.1 untuk peningkatan fitur dan stabilitas.
 
 **🐞 Perbaikan & Peningkatan (1)**
-- Memperketat keamanan tautan verifikasi pribadi dengan penanda sekali pakai, mencegah klaim ganda dan spam thread bantuan, serta memisahkan data metadata sandbox dari server utama.
+- Memperketat keamanan tautan verifikasi pribadi dengan penanda sekali pakai, mencegah klaim ganda dan spam thread bantuan, serta memisahkan catatan ruang uji dari server utama.
 ### 4.9.0 · 23 Des 2026
 Pembaruan v4.9.0 untuk peningkatan fitur dan stabilitas.
 
