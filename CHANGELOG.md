@@ -17,6 +17,12 @@
 ## Seri 5.4
 > Pembaruan seri 5.4.
 
+
+### 5.4.1 · 29 Des 2026
+Pembaruan v5.4.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Mengharuskan petugas mengklaim antrean verifikasi sebelum menyetujui atau menolak, sekaligus menambahkan form alasan keputusan dan pembaruan status langsung pada kartu laporan.
 ### 5.4.0 · 29 Des 2026
 Pembaruan v5.4.0 untuk peningkatan fitur dan stabilitas.
 
