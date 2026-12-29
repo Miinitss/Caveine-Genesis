@@ -19,6 +19,12 @@
 > Pembaruan seri 5.5.
 
 
+
+### 5.5.2 · 29 Des 2026
+Pembaruan v5.5.2 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memperbaiki tampilan panel agar judul atau keterangan yang sengaja dikosongkan tidak muncul kembali otomatis saat diperbarui dari web.
 ### 5.5.1 · 29 Des 2026
 Pembaruan v5.5.1 untuk peningkatan fitur dan stabilitas.
 
