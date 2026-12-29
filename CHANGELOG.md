@@ -14,6 +14,15 @@
 
 
 
+
+## Seri 5.5
+> Pembaruan seri 5.5.
+
+### 5.5.0 · 29 Des 2026
+Pembaruan v5.5.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Thread bantuan verifikasi pribadi kini memakai tampilan ramah dua bahasa yang seragam dengan tombol Tutup Dengan Alasan khusus petugas setelah klaim dari log verifikasi.
 ## Seri 5.4
 > Pembaruan seri 5.4.
 
