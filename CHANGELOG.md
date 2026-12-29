@@ -1,6 +1,18 @@
 # Changelog — Caveine Genesis
 
 
+
+## Seri 2.3
+> Pembaruan seri 2.3.
+
+### 2.3.0 · 30 Des 2026
+Pembaruan v2.3.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Daftar channel dan peran di panel pengelolaan kini menampilkan nama asli sesuai akses Genesis agar pengaturan lebih mudah dikenali.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Menyempurnakan penyimpanan catatan kebijakan usia serta penanganan pembaruan peninjauan agar berjalan lancar.
 ## Seri 2.2
 > Pembaruan seri 2.2.
 
