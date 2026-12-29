@@ -4,6 +4,13 @@
 ## Seri 2.2
 > Pembaruan seri 2.2.
 
+
+### 2.2.1 · 29 Des 2026
+Pembaruan v2.2.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (2)**
+- Mempercepat pembukaan formulir verifikasi usia agar langsung merespons tanpa jeda
+- Memperbaiki pemrosesan permintaan pengaturan dari halaman web termasuk tahap kunci saluran dan pencabutan peran berwaktu
 ### 2.2.0 · 29 Des 2026
 Pembaruan v2.2.0 untuk peningkatan fitur dan stabilitas.
 
