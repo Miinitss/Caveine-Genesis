@@ -18,6 +18,12 @@
 > Pembaruan seri 5.4.
 
 
+
+### 5.4.2 · 29 Des 2026
+Pembaruan v5.4.2 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Menghapus syarat tunggu 10 menit tambahan dari bot pada verifikasi warga, menambahkan emoji pada tombol klaim serta setujui/tolak, dan memastikan tombol tautan verifikasi tidak kedaluwarsa di bot.
 ### 5.4.1 · 29 Des 2026
 Pembaruan v5.4.1 untuk peningkatan fitur dan stabilitas.
 
