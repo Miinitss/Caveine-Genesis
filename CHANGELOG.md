@@ -18,6 +18,12 @@
 ## Seri 5.5
 > Pembaruan seri 5.5.
 
+
+### 5.5.1 · 29 Des 2026
+Pembaruan v5.5.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Perubahan tampilan panel verifikasi utama dari web kini langsung memperbarui pesan panel yang sudah terkirim di Discord (termasuk panel dua embed).
 ### 5.5.0 · 29 Des 2026
 Pembaruan v5.5.0 untuk peningkatan fitur dan stabilitas.
 
