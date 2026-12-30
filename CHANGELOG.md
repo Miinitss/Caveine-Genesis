@@ -2,6 +2,18 @@
 
 
 
+
+## Seri 2.4
+> Pembaruan seri 2.4.
+
+### 2.4.0 · 30 Des 2026
+Pembaruan v2.4.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Menyelaraskan daftar pengurus aktif termasuk Kaisar serta foto profil terbaru dan data alumni staf agar selalu segar di halaman web.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Menjaga keakuratan ID anggota pada data pengurus supaya foto profil yang tampil selalu sesuai pemiliknya.
 ## Seri 2.3
 > Pembaruan seri 2.3.
 
