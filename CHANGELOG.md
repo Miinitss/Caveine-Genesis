@@ -3,6 +3,15 @@
 
 
 
+
+## Seri 2.5
+> Pembaruan seri 2.5.
+
+### 2.5.0 · 30 Des 2026
+Pembaruan v2.5.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Menyelaraskan nama peran, nama panggilan, dan foto profil pengurus secara otomatis setiap kali ada perubahan di Discord.
 ## Seri 2.4
 > Pembaruan seri 2.4.
 
