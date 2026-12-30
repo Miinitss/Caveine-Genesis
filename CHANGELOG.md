@@ -6,6 +6,12 @@
 ## Seri 2.4
 > Pembaruan seri 2.4.
 
+
+### 2.4.1 · 30 Des 2026
+Pembaruan v2.4.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Melengkapi kategori jabatan terdahulu bagi enam alumni pengurus pada daftar struktur.
 ### 2.4.0 · 30 Des 2026
 Pembaruan v2.4.0 untuk peningkatan fitur dan stabilitas.
 
