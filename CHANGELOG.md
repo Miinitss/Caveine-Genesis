@@ -7,6 +7,12 @@
 > Pembaruan seri 2.4.
 
 
+
+### 2.4.2 · 30 Des 2026
+Pembaruan v2.4.2 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Menambahkan satu mantan Diplomat ke daftar alumni pengurus dan mempercepat pembaruan foto profil bagi alumni yang baru dicatat.
 ### 2.4.1 · 30 Des 2026
 Pembaruan v2.4.1 untuk peningkatan fitur dan stabilitas.
 
