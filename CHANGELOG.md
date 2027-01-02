@@ -4,9 +4,28 @@
 
 
 
+
+## Seri 2.6
+> Pembaruan alur bantuan verifikasi dan penyelarasan izin lintas bot.
+
+### 2.6.0 · 2 Jan 2027
+Perbaikan tombol bantuan verifikasi serta dukungan tampilan sambutan dua bagian yang dapat diatur.
+
+**✨ Fitur Baru (1)**
+- Tampilan pesan sambutan pada utas bantuan verifikasi kini hadir dalam dua bagian rapi lengkap dengan spanduk dan ikon kaki yang dapat diubah langsung dari editor tampilan.
+
+**🐞 Perbaikan & Peningkatan (2)**
+- Memperbaiki tombol bantuan verifikasi yang sebelumnya gagal dibuka dengan mengalihkan ruang bantuan langsung ke saluran verifikasi utama dan menjaga alur penutupan utas tetap rapi.
+- Jeda pengiriman ulang bantuan verifikasi kini hanya aktif setelah utas bantuan benar-benar berhasil dibuat sehingga warga tidak terhambat saat terjadi gangguan sementara.
 ## Seri 2.5
 > Pembaruan seri 2.5.
 
+
+### 2.5.1 · 31 Des 2026
+Pembaruan v2.5.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memastikan jadwal pembaruan daftar pengurus dan alumni tetap berjalan rutin setiap 6 jam meskipun proses hitung statistik sempat terkendala.
 ### 2.5.0 · 30 Des 2026
 Pembaruan v2.5.0 untuk peningkatan fitur dan stabilitas.
 
